@@ -548,6 +548,8 @@ body.bird #pace,body.pano #pace{display:none}
 #loading #track b{width:2%;border-radius:4px}
 #loading button{min-height:44px;margin-right:6px;padding:0 17px}
 #loading #simpler{display:none}
+#shortcut{width:fit-content;display:flex;align-items:center;gap:10px;min-height:44px;margin-top:20px;padding:0 18px;border-radius:24px;border:1px solid #ffffff4d;color:#fff9ed;background:#11221fc9;text-decoration:none;font-weight:600;font-size:14px;touch-action:manipulation}
+#shortcut span{font-size:12px;color:var(--gold);font-weight:500}
 #loading[data-error] #simpler{display:inline-flex}
 #loading[data-error] #trip{display:none}
 #loading[data-error] #stage{flex:1;text-align:left;margin-top:20px}
@@ -602,6 +604,8 @@ body:not(.ready) #hud{visibility:hidden}
  #loading .seal{width:37px;height:42px}
  #loading h1{font-size:28px}
  #loading #track{margin-top:14px}
+ #loading #shortcut{margin-top:9px}
+ #loading[data-error] .brand{display:none}
 }
 @media (max-width:355px){
  #loading .arriving{display:grid}
@@ -614,6 +618,7 @@ body:not(.ready) #hud{visibility:hidden}
 }
 
 </style>
+<script defer src="assets/walk-0f960dabc45c.js"></script>
 </head>
 <body>
 <svg id="library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0">
@@ -630,7 +635,7 @@ body:not(.ready) #hud{visibility:hidden}
     </div>
     <div id="track"><b></b></div>
     <div class="arriving" role="status"><p id="trip">东侧入口 · 北街瓷砖楼</p><p id="stage">准备街景</p></div>
-    <button id="retry" class="warm" hidden>重新载入</button>
+    <a id="shortcut" href="quick.html">先看沿路九景 <span>不到 1 MB　›</span></a><button id="retry" class="warm" hidden>重新载入</button>
     <button id="simpler">看轻量全景</button>
   </div>
 </div>
@@ -1096,5 +1101,5 @@ THE SOFTWARE.
 <script type="application/octet-stream" id="sphere-G2084" data-src="assets/sphere-G2084-42f400815b23.webp"></script>
 <script type="application/octet-stream" id="sphere-G2095" data-src="assets/sphere-G2095-8e11ff9c429b.webp"></script>
 </div>
-<script src="assets/walk-313bf65fbf75.js"></script>
+
 </body></html>
